@@ -1,0 +1,21 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Jupyter Book build
+book/_build/

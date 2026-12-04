@@ -1,0 +1,9 @@
+format: jb-book
+root: index
+
+chapters:
+  - file: 01_tabular_eda
+  - file: 02_tabular_preprocessing
+  - file: 03_text_eda
+  - file: 04_text_preprocessing
+  - file: report
