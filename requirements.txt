@@ -3,14 +3,9 @@ pandas
 matplotlib
 seaborn
 scipy
-scikit-learn
-statsmodels
 missingno
 jupyter
 jupyter-book
 ipykernel
 nltk
 wordcloud
-gensim
-transformers
-sentence-transformers

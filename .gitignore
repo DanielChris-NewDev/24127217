@@ -19,3 +19,7 @@ Thumbs.db
 
 # Jupyter Book build
 book/_build/
+
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
