@@ -24,7 +24,7 @@ Raw datasets are not stored in this repository.
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/DanielChris-NewDev/data-preprocessing.git
 cd data-preprocessing
 ```
 

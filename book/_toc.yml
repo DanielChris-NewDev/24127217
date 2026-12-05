@@ -2,8 +2,9 @@ format: jb-book
 root: index
 
 chapters:
-  - file: 01_tabular_eda
-  - file: 02_tabular_preprocessing
-  - file: 03_text_eda
+  - file: 00_download_datasets
+  - file: 01_EDA_tabular
+  - file: 02_preprocessing_tabular
+  - file: 03_EDA_text
   - file: 04_text_preprocessing
   - file: report

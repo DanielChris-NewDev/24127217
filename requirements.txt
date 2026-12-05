@@ -5,7 +5,7 @@ seaborn
 scipy
 missingno
 jupyter
-jupyter-book
+jupyter-book<2
 ipykernel
 nltk
 wordcloud
