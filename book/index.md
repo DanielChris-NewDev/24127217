@@ -1,15 +1,15 @@
 # Data Preprocessing
 
-Cuốn book trình bày quá trình khám phá và tiền xử lý hai loại dữ liệu:
+This book explores and preprocesses two types of data:
 
-- **Dữ liệu bảng:** bộ Adult Census Income.
-- **Dữ liệu văn bản:** các review phim IMDB.
+- **Tabular data:** Adult Census Income.
+- **Text data:** IMDB movie reviews.
 
-## Các chương
+## Chapters
 
-1. Tải và chuẩn bị dữ liệu.
-2. Khám phá dữ liệu bảng và dữ liệu văn bản.
-3. Tiền xử lý dữ liệu cho từng loại.
-4. Báo cáo kết quả và thảo luận.
+1. Downloading and preparing the datasets.
+2. Exploratory analysis of tabular data.
+3. Exploratory analysis of text data.
+4. Results and discussion.
 
-Các notebook là nguồn chính của phân tích. Dữ liệu thô không được lưu trong repository; xem README để biết nguồn dữ liệu và cách cài đặt, build book.
+The notebooks are the primary source of analysis. Raw datasets are not stored in this repository; see the README for dataset links, environment setup, and build instructions.
